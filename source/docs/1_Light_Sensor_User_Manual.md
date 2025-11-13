@@ -1,6 +1,6 @@
 # 1. Light Sensor User Manual
 
-<img class="common_img" src="../_static/media/chapter_1/section_1/media/image2.png" style="width:300px" />
+<img class="common_img" src="../_static/media/chapter_1/section_1/media/image2.png" style="width:500px" />
 
 ## 1.1 Light Sensor Overview 
 
@@ -14,7 +14,7 @@ The sensor primarily consists of a QT523C photodiode and an LM358 chip (voltage 
 
 The LM358 implements a voltage comparator in the sensor, with a miniature potentiometer for manual threshold adjustment. When ambient light exceeds the threshold, LED1 on the sensor lights up and the OUT pin outputs a low logic level. Below the threshold, LED1 is off and OUT terminal outputs a high logic level.
 
-<img class="common_img" src="../_static/media/chapter_1/section_1/media/image3.png" style="width:100px" />
+<img class="common_img" src="../_static/media/chapter_1/section_1/media/image3.png" style="width:120px" />
 
 Adjust the potentiometer to set the threshold for the current environment. At this point, LED1 will be partially on, indicating that the sensor is at its highest sensitivity.
 
@@ -36,7 +36,7 @@ For information about the chips used in this module, please refer to "**[Schemat
 
 ### 1.3.1 Pin Description 
 
-<img class="common_img" src="../_static/media/chapter_1/section_1/media/image2.png" style="width:300px" />
+<img class="common_img" src="../_static/media/chapter_1/section_1/media/image2.png" style="width:500px" />
 
 | Pin  |                       Pin Description                        |
 | :--: | :----------------------------------------------------------: |

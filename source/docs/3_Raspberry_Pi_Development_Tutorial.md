@@ -1,6 +1,6 @@
 # 3. Raspberry Pi Development Tutorial
 
-<img class="common_img" src="../_static/media/chapter_1/section_3/media/image1.png" style="width:400px" />
+<img class="common_img" src="../_static/media/chapter_1/section_3/media/image1.png" style="width:500px" />
 
 ## 3.1 Preparation 
 
@@ -8,7 +8,7 @@
 
 This section illustrates connecting the ADC module to the light sensor using jumper wires. Refer to the diagram below for wiring：
 
-<img class="common_img" src="../_static/media/chapter_1/section_3/media/image4.png" style="width:500px" />
+<img class="common_img" src="../_static/media/chapter_1/section_3/media/image4.png" style="width:700px" />
 
 > [!NOTE]
 >

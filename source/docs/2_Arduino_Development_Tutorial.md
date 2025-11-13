@@ -1,6 +1,6 @@
 # 2. Arduino Development Tutorial
 
-<img class="common_img" src="../_static/media/chapter_1/section_2/media/image1.png" style="width:400px" />
+<img class="common_img" src="../_static/media/chapter_1/section_2/media/image1.png" style="width:500px" />
 
 ## 2.1 Preparation
 
@@ -8,11 +8,11 @@
 
 In this section, a 4-pin cable is connected to pins A2 and A3 on the Arduino expansion board for demonstration purposes. Refer to the diagram below:
 
-<img class="common_img" src="../_static/media/chapter_1/section_2/media/image4.png" style="width:500px" />
+<img class="common_img" src="../_static/media/chapter_1/section_2/media/image4.png" style="width:700px" />
 
 If you don’t have the Arduino expansion board, you could directly connect the sensor to the Arduino board using DuPont wires. The connection diagram is shown below:
 
-<img class="common_img" src="../_static/media/chapter_1/section_2/media/image5.png" style="width:500px" />
+<img class="common_img" src="../_static/media/chapter_1/section_2/media/image5.png" style="width:700px" />
 
 > [!NOTE]
 >
